@@ -12,19 +12,27 @@ Building scalable web applications, cloud-native systems, and automation workflo
 
 ## 🚀 About Me
 
-I'm a Full Stack Software Engineer with hands-on experience developing frontend applications, backend services, cloud-native workflows, and automation solutions.
+I'm a cloud-focused Full Stack Software Engineer at **ThoughtIn Solutions**, Gurugram, and an M.Tech student in **AI & Machine Learning** at BITS Pilani (distance programme).
 
-Currently working on production systems involving:
+I build React, Java and Python applications on Google Cloud, with a focus on serverless design, asynchronous messaging and REST APIs. Before this, I worked on computer vision at Anantagni Industries.
 
-* Frontend development using React and JavaScript
-* Backend services using Java and Python
-* Cloud-native applications on Google Cloud Platform (GCP)
-* Event-driven architectures using Pub/Sub and Cloud Functions
-* Firestore database integrations
-* API development and workflow automation
-* Production deployment, monitoring, and debugging
+---
 
-I enjoy solving real-world business problems by combining software engineering, cloud technologies, and automation.
+## 💼 Experience
+
+**Associate Software Engineer**, ThoughtIn Solutions *(Aug 2025 – Present)*
+
+* Analytics modules for engagement, retention and supplier tracking
+* Cloud Functions, Pub/Sub and Firestore workflows
+* React features on Java and Python REST APIs
+
+**Software Engineer Intern**, ThoughtIn Solutions *(May – Aug 2025)*
+
+* Python backend services and deployment automation with Docker and GitHub Actions
+
+**AI Intern, Computer Vision**, Anantagni Industries *(Apr – Jul 2025)*
+
+* YOLO-based plastic waste classification, with image collection, augmentation and labelling
 
 ---
 
@@ -34,54 +42,60 @@ I enjoy solving real-world business problems by combining software engineering, 
 |-----------|-------------|
 | **Languages** | Java • Python • JavaScript • SQL |
 | **Frontend** | React • HTML5 • CSS3 |
-| **Backend** | Flask • REST APIs • API Integration |
+| **Backend** | Flask • SQLAlchemy • REST APIs |
 | **Cloud** | GCP • Cloud Functions • Firestore • Pub/Sub • App Engine |
-| **DevOps** | Docker • GitHub Actions • CI/CD |
+| **DevOps** | Docker • GitHub Actions • CI/CD • Linux |
 | **Databases** | Firestore • MySQL • SQLAlchemy |
-| **AI & ML** | YOLO • CNN • OpenAI Whisper • Computer Vision |
-| **Tools** | Git • GitHub • VS Code • Postman • Jupyter Notebook |
+| **AI & ML** | PyTorch • YOLOv5 • OpenAI Whisper • Computer Vision • Speech Recognition |
+| **Tools** | Git • GitHub • Jira • Selenium • VS Code • Postman • Jupyter Notebook |
 
 ---
 
 ## 🌟 Featured Projects
 
-### ☁️ Local GCP Emulator
+### ☁️ [Local GCP Emulator](https://github.com/Harshit-Kandoi/projects/tree/main/internships/thoughtin/local-gcp-emulator)
 
-Simulated Firestore and Pub/Sub services locally to enable offline development and testing of cloud-native applications.
+Runs a Firestore and Pub/Sub workflow locally, so changes can be tested before deployment.
 
 **Tech:** Python, Flask, Firestore Emulator, Pub/Sub Emulator
 
-### 🎙️ Whisper Transcription Web Application
+### 🤟 [ASL Hand Sign Detection](https://github.com/Harshit-Kandoi/ASL-letter-detection)
 
-Built a web-based speech-to-text application using OpenAI Whisper for automated audio and video transcription.
+Real-time recognition of 26 American Sign Language hand signs from a webcam, with 90%+ accuracy.
+
+**Tech:** Python, YOLOv5, Computer Vision
+
+### 🎙️ [Whisper Transcription Web App](https://github.com/Harshit-Kandoi/projects/tree/main/ai-apps/transcription)
+
+Turns audio and video files into text.
 
 **Tech:** Python, Flask, OpenAI Whisper
 
-### 🤟 ASL Hand Sign Detection
+### 🎬 [Movie Recommendation System](https://github.com/Harshit-Kandoi/projects/tree/main/machine-learning/movie-recommender)
 
-Implemented a real-time American Sign Language recognition system capable of detecting 26 hand signs using YOLOv5.
+Suggests similar movies using content-based filtering.
 
-**Tech:** Python, OpenCV, YOLOv5
+**Tech:** Python, Streamlit, Machine Learning
 
-### 🎬 Movie Recommendation System
+### 📊 [Credit Card Financial Dashboard](https://github.com/Harshit-Kandoi/projects/tree/main/data-sql/credit-card-dashboard)
 
-Built a personalized recommendation engine using collaborative and content-based filtering techniques.
-
-**Tech:** Python, SQLAlchemy, Flask
-
-### 📊 Credit Card Financial Dashboard
-
-Created an interactive Power BI dashboard for analyzing customer spending patterns, payment trends, and business KPIs.
+Weekly dashboard of revenue, transactions and customer behaviour.
 
 **Tech:** Power BI, SQL
+
+📂 More in [**projects**](https://github.com/Harshit-Kandoi/projects): machine learning, deep learning, AI apps, SQL, Python and coursework.
 
 ---
 
 ## 🏆 Certifications
 
-✅ Google Associate Cloud Engineer (ACE) – Google Cloud
+✅ Google Associate Cloud Engineer (ACE) – Google Cloud (2026)
 
-✅ Docker Foundations Professional Certificate – Docker
+✅ Docker Foundations Professional Certificate – Docker (2025)
+
+✅ System Design Masterclass – Udemy (2026)
+
+✅ Software QA and Test Automation Engineering – Coursera (2026)
 
 ✅ Career Essentials in GitHub Copilot – GitHub
 
@@ -109,7 +123,7 @@ Created an interactive Power BI dashboard for analyzing customer spending patter
 
 💼 LinkedIn: [www.linkedin.com/in/harshit-kandoi](http://www.linkedin.com/in/harshit-kandoi)
 
-🌐 Portfolio: [https://harshit-kandoi.netlify.app](https://harshit-kandoi.netlify.app)
+🌐 Portfolio: [https://portfolio.harshitkandoi.in](https://portfolio.harshitkandoi.in)
 
 🐙 GitHub: github.com/Harshit-Kandoi
 
