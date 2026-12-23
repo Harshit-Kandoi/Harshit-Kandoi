@@ -9,14 +9,14 @@ Associate Software Engineer at ThoughtIn Solutions, Google Associate Cloud Engin
 
 | Product | What it does | Under the hood |
 |---|---|---|
-| **[Breakpip](https://breakpip.harshitkandoi.in)** ([code](https://github.com/Harshit-Kandoi/pixel-buddy)) | Break and water reminders for Chrome, Windows, macOS and Linux | Electron and TypeScript; releases built automatically for each platform, with checksums |
-| **[RehearseTalk](https://rehearsetalk.harshitkandoi.in)** (public beta, [case study](https://github.com/Harshit-Kandoi/clearcue-case-study)) | AI speaking coach for interviews and presentations | Supabase, a fallback chain across AI providers, a Kotlin Android app in testing |
+| **[Breakpip](https://breakpip.harshitkandoi.in)** ([code](https://github.com/Harshit-Kandoi/breakpip)) | Break and water reminders for Chrome, Windows, macOS and Linux | Electron and TypeScript; releases built automatically for each platform, with checksums |
+| **[RehearseTalk](https://rehearsetalk.harshitkandoi.in)** (public beta, [case study](https://github.com/Harshit-Kandoi/rehearsetalk-case-study)) | AI speaking coach for interviews and presentations | Supabase, a fallback chain across AI providers, a Kotlin Android app in testing |
 | **[SachKhata](https://sachkhata.harshitkandoi.in)** | Financial self-awareness check with a score and projection | Server-side scoring engine; React web app and API, with an Android app in internal testing |
 
 ## Code you can read
 
-- **Tested and released:** [Breakpip workflows](https://github.com/Harshit-Kandoi/pixel-buddy/tree/main/.github/workflows)
-- **Full stack with CI:** [portfolio](https://github.com/Harshit-Kandoi/portfolio): React, serverless functions, unit and browser tests, Lighthouse checks
+- **Tested and released:** [Breakpip workflows](https://github.com/Harshit-Kandoi/breakpip/tree/main/.github/workflows)
+- **Full stack with CI:** [portfolio](https://portfolio.harshitkandoi.in): React, serverless functions, unit and browser tests, Lighthouse checks
 - **Cloud messaging:** [local GCP emulator](https://github.com/Harshit-Kandoi/projects/tree/main/internships/thoughtin/local-gcp-emulator): Pub/Sub to Firestore on your own machine
 - **Machine learning:** [ASL hand sign detection](https://github.com/Harshit-Kandoi/ASL-letter-detection) (YOLOv5), [Doom agents](https://github.com/Harshit-Kandoi/doom_reinforcement_learning) (PPO)
 - **Everything smaller:** [projects](https://github.com/Harshit-Kandoi/projects): ML, AI apps, SQL, Python and coursework
